@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ka" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DubSync KA — ქართული ვიდეო-დუბლირების სტუდია</title>
+    <meta
+      name="description"
+      content="სრული ციკლის ქართული ვიდეო-დუბლირების სტუდია: ზუსტი სინქრონიზაცია, უფასო ნეირალური ქართული გახმოვანება, პირადი ხმით ჩაწერა, ფონური მუსიკის შენარჩუნება და MP4/Reels აწყობა."
+    />
+    <meta property="og:title" content="DubSync KA — ქართული ვიდეო-დუბლირების სტუდია" />
+    <meta
+      property="og:description"
+      content="სრული ციკლის ქართული ვიდეო-დუბლირების სტუდია: ზუსტი სინქრონიზაცია, უფასო ნეირალური გახმოვანება, პირადი ხმა და MP4/Reels აწყობა."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('dubsync_theme');
+          if (t === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f6f7fa] dark:bg-[#090b10] text-slate-900 dark:text-slate-100 antialiased selection:bg-amber-500/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
